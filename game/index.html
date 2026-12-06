@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bell at Low Water — a point and click harbour tale</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="stage" aria-label="The Bell at Low Water, a point and click game">
+  <canvas id="scene" width="1280" height="720"></canvas>
+
+  <header id="ribbon">
+    <div id="game-title">THE BELL AT LOW WATER</div>
+    <div id="objective">Objective: find out why the harbour bell is silent.</div>
+    <button id="sound-toggle" type="button" title="Sound on or off (M)">sound: on</button>
+  </header>
+
+  <div id="cursor-tag" hidden></div>
+
+  <section id="dialogue" hidden aria-live="polite">
+    <div id="speaker">Bram</div>
+    <p id="dialogue-line"></p>
+    <div id="choices"></div>
+    <div id="dialogue-hint">click or press Space to continue</div>
+  </section>
+
+  <footer id="inventory-strip" aria-label="Inventory">
+    <span id="inventory-label">WREN'S POCKETS</span>
+    <div id="inventory-slots"></div>
+    <span id="controls-hint">click: walk / use &nbsp;·&nbsp; A D or arrows: walk &nbsp;·&nbsp; E: use nearest &nbsp;·&nbsp; Tab: next hotspot &nbsp;·&nbsp; H: hotspot rings</span>
+  </footer>
+
+  <section id="ending-card" hidden>
+    <h1>The Moth answers.</h1>
+    <p id="ending-text"></p>
+    <button id="restart" type="button">Play again</button>
+  </section>
+</main>
+<script src="js/audio.js"></script>
+<script src="js/scene-painting.js"></script>
+<script src="js/character.js"></script>
+<script src="js/inventory.js"></script>
+<script src="js/dialogue.js"></script>
+<script src="js/puzzles.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
